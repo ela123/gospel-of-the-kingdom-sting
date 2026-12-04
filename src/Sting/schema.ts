@@ -35,6 +35,10 @@ export const stingSchema = z.object({
   taglineAm: z.string().default(''),
 
   // Nudge & Audio
+  channelName: z.string().default('Gospel of Kingdom'),
+  channelNameAm: z.string().default('የመንግሥቱ ወንጌል'),
+  channelHandle: z.string().default(''),
+  avatarSrc: z.string().default('brand/logo.jpg'),
   speed: z.number().min(0.5).max(3).step(0.1).default(1.5),
   sound: z.boolean().default(true),
   audioSrc: z.string().default(''),

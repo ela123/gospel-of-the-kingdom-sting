@@ -155,10 +155,10 @@ export const Sting: React.FC<StingProps> = (props) => {
             }}
           >
             <YouTubeSubscribeNudge
-              avatarSrc={staticFile(props.logoPath)}
-              name="Gospel of the Kingdom"
-              nameAm={props.titleAm}
-              handle={props.handle}
+              avatarSrc={staticFile(props.avatarSrc)}
+              channelName={props.channelName}
+              channelNameAm={props.channelNameAm}
+              channelHandle={props.channelHandle}
               speed={props.speed}
               sound={props.sound}
               navyDeep={props.navyDeep}

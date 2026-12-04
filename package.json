@@ -6,12 +6,7 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "typecheck": "tsc --noEmit",
-    "render": "npm run render:sting",
-    "render:sting": "remotion render Sting out/sting.mp4",
-    "render:vertical": "remotion render StingVertical out/sting-vertical.mp4",
-    "render:overlay:prores": "remotion render StingOverlay out/sting-overlay.mov --codec=prores --prores-profile=4444 --pixel-format=yuva444p10le",
-    "render:overlay:webm": "remotion render StingOverlay out/sting-overlay.webm --codec=vp8 --pixel-format=yuva420p",
-    "render:lower-third": "remotion render LowerThird out/lower-third.mov --codec=prores --prores-profile=4444 --pixel-format=yuva444p10le"
+    "render": "remotion render Sting out/sting.mp4 --codec=h264"
   },
   "dependencies": {
     "@remotion/cli": "4.0.548",

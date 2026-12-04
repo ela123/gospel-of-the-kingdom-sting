@@ -2,11 +2,13 @@ import {loadFont} from '@remotion/google-fonts/Inter';
 import {Audio} from '@remotion/media';
 import {ding, mouseClick} from '@remotion/sfx';
 import React from 'react';
+import {fontAm} from './fonts';
 import {
 	CanvasImage,
 	Easing,
 	Interactive,
 	interpolate,
+	staticFile,
 	useCurrentFrame,
 	useVideoConfig,
 	type InteractiveTransformProps,
@@ -22,9 +24,9 @@ const YouTubeSubscribeNudgeInner: React.FC<
 		readonly clickSrc?: string;
 		readonly dingSrc?: string;
 		readonly avatarSrc?: string;
-		readonly name?: string;
-		readonly nameAm?: string;
-		readonly handle?: string;
+		readonly channelName?: string;
+		readonly channelNameAm?: string;
+		readonly channelHandle?: string;
 		readonly speed?: number;
 		readonly sound?: boolean;
 		readonly navyDeep?: string;
@@ -33,10 +35,10 @@ const YouTubeSubscribeNudgeInner: React.FC<
 > = ({
 	clickSrc = mouseClick,
 	dingSrc = ding,
-	avatarSrc = 'https://remotion.media/elements/social-endcard-remotion-logo.png',
-	name = 'Gospel of the Kingdom',
-	nameAm = 'የመንግሥቱ ወንጌል',
-	handle = '',
+	avatarSrc = staticFile('brand/logo.jpg'),
+	channelName = 'Gospel of Kingdom',
+	channelNameAm = 'የመንግሥቱ ወንጌል',
+	channelHandle = '',
 	speed = 1.5,
 	sound = true,
 	navyDeep = '#0A1330',
@@ -177,7 +179,7 @@ const YouTubeSubscribeNudgeInner: React.FC<
 							style={{
 								color: '#ffffff',
 								fontFamily: 'Inter',
-								fontSize: 34,
+								fontSize: 30,
 								fontWeight: 800,
 								lineHeight: 1.1,
 								overflow: 'hidden',
@@ -185,24 +187,44 @@ const YouTubeSubscribeNudgeInner: React.FC<
 								whiteSpace: 'nowrap',
 							}}
 						>
-							Remotion
+							{channelName}
 						</Interactive.Div>
-						<Interactive.Div
-							name="Channel handle"
-							style={{
-								color: '#a9abb3',
-								fontFamily: 'Inter',
-								fontSize: 21,
-								fontWeight: 600,
-								lineHeight: 1.15,
-								marginTop: 6,
-								overflow: 'hidden',
-								textOverflow: 'ellipsis',
-								whiteSpace: 'nowrap',
-							}}
-						>
-							@remotion
-						</Interactive.Div>
+						{channelNameAm ? (
+							<Interactive.Div
+								name="Channel name Amharic"
+								style={{
+									color: '#d8d2c5',
+									fontFamily: fontAm,
+									fontSize: 20,
+									fontWeight: 600,
+									lineHeight: 1.15,
+									marginTop: 4,
+									overflow: 'hidden',
+									textOverflow: 'ellipsis',
+									whiteSpace: 'nowrap',
+								}}
+							>
+								{channelNameAm}
+							</Interactive.Div>
+						) : null}
+						{channelHandle ? (
+							<Interactive.Div
+								name="Channel handle"
+								style={{
+									color: '#a9abb3',
+									fontFamily: 'Inter',
+									fontSize: 19,
+									fontWeight: 600,
+									lineHeight: 1.15,
+									marginTop: 4,
+									overflow: 'hidden',
+									textOverflow: 'ellipsis',
+									whiteSpace: 'nowrap',
+								}}
+							>
+								{channelHandle}
+							</Interactive.Div>
+						) : null}
 					</div>
 
 					<div
