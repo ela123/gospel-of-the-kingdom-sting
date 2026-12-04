@@ -11,9 +11,9 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
-import { fontAm, fontEn, waitForStingFonts } from './fonts';
-import { PaperTexture } from './paper-texture.element';
-import { StingProps } from './schema';
+import { fontAm, fontEn, waitForStingFonts } from '../Sting/fonts';
+import { PaperTexture } from '../Sting/paper-texture.element';
+import { StingProps } from '../Sting/schema';
 
 export const LowerThird: React.FC<StingProps> = (props) => {
   const frame = useCurrentFrame();
