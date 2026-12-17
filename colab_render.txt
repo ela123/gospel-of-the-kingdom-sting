@@ -1,5 +1,5 @@
 # Google Colab Render Script — Maranatha Gospel & Gospel of Kingdom (8s Intros)
-# Branch: maranatha-gospel
+# Branch: both-intros
 # Repo: https://github.com/ela123/gospel-of-the-kingdom-sting.git
 #
 # Copy and run each cell in Google Colab (https://colab.research.google.com/)
@@ -8,7 +8,7 @@
 # CELL 1: Clone the branch, install system deps & npm packages
 # ============================================================
 !rm -rf gospel-of-the-kingdom-sting
-!git clone -b maranatha-gospel https://github.com/ela123/gospel-of-the-kingdom-sting.git
+!git clone -b both-intros https://github.com/ela123/gospel-of-the-kingdom-sting.git
 %cd gospel-of-the-kingdom-sting
 
 # Install Chromium dependencies required by Remotion on Ubuntu/Colab
