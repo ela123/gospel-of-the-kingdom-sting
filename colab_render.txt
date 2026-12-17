@@ -1,4 +1,4 @@
-# Google Colab Render Script — Maranatha Gospel (ማራናታ ወንጌል)
+# Google Colab Render Script — Maranatha Gospel & Gospel of Kingdom (8s Intros)
 # Branch: maranatha-gospel
 # Repo: https://github.com/ela123/gospel-of-the-kingdom-sting.git
 #
@@ -7,6 +7,7 @@
 # ============================================================
 # CELL 1: Clone the branch, install system deps & npm packages
 # ============================================================
+!rm -rf gospel-of-the-kingdom-sting
 !git clone -b maranatha-gospel https://github.com/ela123/gospel-of-the-kingdom-sting.git
 %cd gospel-of-the-kingdom-sting
 
@@ -19,12 +20,14 @@
 !npx remotion browser ensure
 
 # ============================================================
-# CELL 2: Render MaranathaSting (1920x1080, 30fps, H.264 MP4)
+# CELL 2: Render Both 8s Intros (1920x1080, 30fps, H.264 MP4)
 # ============================================================
-!npx remotion render MaranathaSting out/maranatha-sting.mp4 --codec=h264
+!npx remotion render MaranathaIntro out/maranatha-intro.mp4 --codec=h264
+!npx remotion render GospelIntro out/gospel-intro.mp4 --codec=h264
 
 # ============================================================
-# CELL 3: Download the rendered video to your computer
+# CELL 3: Download the rendered videos to your computer
 # ============================================================
 from google.colab import files
-files.download('out/maranatha-sting.mp4')
+files.download('out/maranatha-intro.mp4')
+files.download('out/gospel-intro.mp4')

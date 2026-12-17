@@ -6,7 +6,8 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "typecheck": "tsc --noEmit",
-    "render": "remotion render Sting out/sting.mp4 --codec=h264"
+    "render": "remotion render Sting out/sting.mp4 --codec=h264",
+    "render:intro": "remotion render MainIntro out/intro.mp4 --codec=h264"
   },
   "dependencies": {
     "@remotion/cli": "4.0.548",
